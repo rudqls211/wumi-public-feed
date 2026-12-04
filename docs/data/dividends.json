@@ -109,7 +109,7 @@
     }
   },
   "dataset": "dividends",
-  "generated_at": "2026-12-03T16:38:51Z",
+  "generated_at": "2026-12-04T13:42:57Z",
   "note": "미국 배당락일 참고용; 지급일·주당 금액은 제공된 경우에만 표시.",
   "provider": "SmarterDividends (US) / OpenDART (KR license gated)",
   "schema_version": 1,

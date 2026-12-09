@@ -3,7 +3,7 @@
     "us": {
       "MSFT": {
         "annual_amount_usd": 3.92,
-        "as_of": "2026-12-07",
+        "as_of": "2026-12-08",
         "date_status": "provider_reported",
         "is_actual_receipt": false,
         "next_declared_amount_usd": null,
@@ -13,6 +13,19 @@
         "source": "SmarterDividends",
         "source_url": "https://smarterdividends.com/stocks/MSFT",
         "symbol": "MSFT"
+      },
+      "VYM": {
+        "annual_amount_usd": 3.676,
+        "as_of": "2026-12-08",
+        "date_status": "provider_reported",
+        "is_actual_receipt": false,
+        "next_declared_amount_usd": null,
+        "next_ex_date": "2026-12-18",
+        "next_pay_date": "2026-12-22",
+        "payment_frequency": "quarterly",
+        "source": "SmarterDividends",
+        "source_url": "https://smarterdividends.com/stocks/VYM",
+        "symbol": "VYM"
       }
     },
     "us_attribution": {
@@ -97,7 +110,7 @@
         },
         {
           "annual_amount_usd": 3.92,
-          "as_of": "2026-12-07",
+          "as_of": "2026-12-08",
           "date_status": "provider_reported",
           "is_actual_receipt": false,
           "next_declared_amount_usd": null,
@@ -138,14 +151,29 @@
           "source_url": "https://smarterdividends.com/stocks/SGOV",
           "symbol": "SGOV"
         }
+      ],
+      "VYM": [
+        {
+          "annual_amount_usd": 3.676,
+          "as_of": "2026-12-08",
+          "date_status": "provider_reported",
+          "is_actual_receipt": false,
+          "next_declared_amount_usd": null,
+          "next_ex_date": "2026-12-18",
+          "next_pay_date": "2026-12-22",
+          "payment_frequency": "quarterly",
+          "source": "SmarterDividends",
+          "source_url": "https://smarterdividends.com/stocks/VYM",
+          "symbol": "VYM"
+        }
       ]
     }
   },
   "dataset": "dividends",
-  "generated_at": "2026-12-08T03:35:09Z",
+  "generated_at": "2026-12-09T00:48:51Z",
   "note": "미국 배당락일 참고용; 지급일·주당 금액은 제공된 경우에만 표시.",
   "provider": "SmarterDividends (US) / OpenDART (KR license gated)",
   "schema_version": 1,
-  "source_at": "2026-12-07",
+  "source_at": "2026-12-08",
   "status": "ok"
 }

@@ -3,7 +3,7 @@
     "us": {
       "MSFT": {
         "annual_amount_usd": 3.92,
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-22",
         "date_status": "provider_reported",
         "is_actual_receipt": false,
         "next_declared_amount_usd": null,
@@ -16,7 +16,7 @@
       },
       "O": {
         "annual_amount_usd": 3.294,
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-22",
         "date_status": "provider_reported",
         "is_actual_receipt": false,
         "next_declared_amount_usd": null,
@@ -26,32 +26,6 @@
         "source": "SmarterDividends",
         "source_url": "https://smarterdividends.com/stocks/O",
         "symbol": "O"
-      },
-      "QQQ": {
-        "annual_amount_usd": 3.091,
-        "as_of": "2026-12-21",
-        "date_status": "provider_reported",
-        "is_actual_receipt": false,
-        "next_declared_amount_usd": null,
-        "next_ex_date": "2026-12-21",
-        "next_pay_date": "2027-01-11",
-        "payment_frequency": "quarterly",
-        "source": "SmarterDividends",
-        "source_url": "https://smarterdividends.com/stocks/QQQ",
-        "symbol": "QQQ"
-      },
-      "QYLD": {
-        "annual_amount_usd": 2.129,
-        "as_of": "2026-12-21",
-        "date_status": "provider_reported",
-        "is_actual_receipt": false,
-        "next_declared_amount_usd": null,
-        "next_ex_date": "2026-12-21",
-        "next_pay_date": "2026-12-24",
-        "payment_frequency": "monthly",
-        "source": "SmarterDividends",
-        "source_url": "https://smarterdividends.com/stocks/QYLD",
-        "symbol": "QYLD"
       }
     },
     "us_attribution": {
@@ -151,7 +125,7 @@
         },
         {
           "annual_amount_usd": 3.92,
-          "as_of": "2026-12-21",
+          "as_of": "2026-12-22",
           "date_status": "provider_reported",
           "is_actual_receipt": false,
           "next_declared_amount_usd": null,
@@ -179,7 +153,7 @@
         },
         {
           "annual_amount_usd": 3.294,
-          "as_of": "2026-12-21",
+          "as_of": "2026-12-22",
           "date_status": "provider_reported",
           "is_actual_receipt": false,
           "next_declared_amount_usd": null,
@@ -269,10 +243,10 @@
     }
   },
   "dataset": "dividends",
-  "generated_at": "2026-12-21T22:06:41Z",
+  "generated_at": "2026-12-22T09:02:04Z",
   "note": "미국 배당락일 참고용; 지급일·주당 금액은 제공된 경우에만 표시.",
   "provider": "SmarterDividends (US) / OpenDART (KR license gated)",
   "schema_version": 1,
-  "source_at": "2026-12-21",
+  "source_at": "2026-12-22",
   "status": "ok"
 }

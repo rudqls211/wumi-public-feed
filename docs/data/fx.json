@@ -2,34 +2,34 @@
   "data": {
     "CNY": {
       "currency": "CNY",
-      "krw_per_unit": 199.98,
-      "source_at": "2026-12-29",
+      "krw_per_unit": 199.85,
+      "source_at": "2026-12-30",
       "unit": 1
     },
     "EUR": {
       "currency": "EUR",
-      "krw_per_unit": 1425.38,
-      "source_at": "2026-12-29",
+      "krw_per_unit": 1422.42,
+      "source_at": "2026-12-30",
       "unit": 1
     },
     "JPY": {
       "currency": "JPY",
-      "krw_per_unit": 8.2074,
-      "source_at": "2026-12-29",
+      "krw_per_unit": 8.1963,
+      "source_at": "2026-12-30",
       "unit": 1
     },
     "USD": {
       "currency": "USD",
-      "krw_per_unit": 1335.24,
-      "source_at": "2026-12-29",
+      "krw_per_unit": 1333.63,
+      "source_at": "2026-12-30",
       "unit": 1
     }
   },
   "dataset": "fx",
-  "generated_at": "2026-12-29T21:15:22Z",
+  "generated_at": "2026-12-30T09:25:58Z",
   "note": null,
   "provider": "Frankfurter daily reference rates",
   "schema_version": 1,
-  "source_at": "2026-12-29",
+  "source_at": "2026-12-30",
   "status": "ok"
 }

@@ -1,8 +1,8 @@
 {
   "data": {},
   "dataset": "tax_policy",
-  "generated_at": "2026-12-31T20:56:54Z",
-  "note": "세법·소득공제 기준 검증 전. 앱 계산 변경 없음",
+  "generated_at": "2027-01-01T09:52:46Z",
+  "note": "해당 연도 세법 기준 미등록",
   "provider": "Reviewed annual policy",
   "schema_version": 1,
   "source_at": null,
